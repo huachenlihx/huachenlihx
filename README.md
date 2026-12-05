@@ -6,7 +6,7 @@ I’m a software engineer based in Ontario, Canada, with **17+ years of professi
 
 **Open to opportunities:** Senior Software Engineer · Full-Stack Developer · AI Application Engineer
 
-[United Supermarket live website](https://adelaide.unitedsupermarketlondon.ca/) · [Appointment Booking live demo](https://appointment.founderdesign.com/) · [Appointment Mobile source](https://github.com/huachenlihx/appointment-mobile) · [QR Code Creator live demo](https://qrcode.founderdesigngroup.ca/) · [GitHub repositories](https://github.com/huachenlihx?tab=repositories) · [Python packages on PyPI](https://pypi.org/user/huachenlihx/) · [npm packages](https://www.npmjs.com/~huachenlihx)
+[United Supermarket live website](https://adelaide.unitedsupermarketlondon.ca/) · [Appointment Booking live demo](https://appointment.founderdesign.com/) · [QR Code Creator live demo](https://qrcode.founderdesigngroup.ca/) · [GitHub repositories](https://github.com/huachenlihx?tab=repositories) · [Python packages on PyPI](https://pypi.org/user/huachenlihx/) · [npm packages](https://www.npmjs.com/~huachenlihx)
 
 ## What I bring
 
@@ -119,31 +119,18 @@ Designed, developed, and deployed a full-stack appointment scheduling platform w
 
 **Next.js · React · TypeScript · Python · Django REST Framework · JWT · MongoDB · Docker · Playwright**
 
-Developed separate development variants of the appointment platform to explore token-based authentication, document-oriented persistence, and reusable administration architecture without replacing the existing production application.
+Developed a complete full-stack appointment booking platform with JWT authentication, MongoDB persistence, and an integrated Django Admin and Next.js dashboard.
 
-- Implemented JWT access/refresh authentication for customer-facing APIs, with token rotation and logout/revocation support.
-- Adapted the Django application to MongoDB using the Django MongoDB backend, ObjectId-compatible migrations, and a local Docker replica set for transaction support.
-- Integrated Django Admin and a Next.js static dashboard under a shared origin, retaining Django session protection for administration and consistent navigation, branding, and theme controls.
-- Extracted reusable React administration layout components and shared CSS into `react-admin-branding-fdg`, with TypeScript declarations and framework-neutral navigation.
-- Expanded the Playwright suite to 25 test cases covering public APIs, authentication, customer UI, administration, and booking/calendar synchronization, including opt-in tests with dedicated credentials and database isolation guidance.
+- Implemented JWT access and refresh tokens, token rotation, revocation, and role-based access controls.
+- Integrated the Django MongoDB backend with ObjectId-compatible migrations and a Docker-based MongoDB replica set for transaction support.
+- Built a same-origin hybrid administration interface with shared navigation, branding, and light/dark theme controls using the published [react-admin-branding-fdg](https://www.npmjs.com/package/react-admin-branding-fdg) package.
+- Developed a 25-case Playwright test suite covering public APIs, authentication, customer workflows, administration, and booking/calendar synchronization.
 
-*Development projects; the MongoDB variant is not presented as a production deployment. The expanded E2E suite has been authored, with full live execution and further regression validation remaining. Application source is not publicly shared.*
+*Completed development project; source code is private.*
 
-### Appointment Booking — React Native Mobile App (Android)
+### Current project — In progress
 
-**React Native · Expo · Expo Router · TypeScript · Django REST APIs · Session Authentication · CSRF Protection · EAS Build**
-
-Built a native Android customer application for the existing Appointment Booking platform, using the same Django backend as the Next.js website rather than a separate mobile backend.
-
-- Implemented customer registration and sign-in flows, account activation resend, password-reset requests, and password change, integrated with existing Django APIs.
-- Developed mobile screens for services, availability, booking, appointment history, rescheduling, and cancellation; booking-related workflows require further end-to-end validation.
-- Integrated Django session-cookie authentication and CSRF protection and resolved an Android HTTPS CSRF 403 issue by supplying the expected API origin on state-changing requests.
-- **Verified login and session persistence on a physical Samsung Android tablet**, including remaining signed in after fully closing and reopening the application.
-- Configured Expo Application Services (EAS) Android development builds and support for portrait/landscape orientation.
-
-**[Mobile source (GitHub)](https://github.com/huachenlihx/appointment-mobile)** · **[Live web application](https://appointment.founderdesign.com/)**
-
-*Android development build tested; Google Play publication is planned but not completed. Additional booking, registration, logout, and release testing remains.*
+- **[Appointment Booking — Android App](https://github.com/huachenlihx/appointment-mobile):** React Native, Expo, TypeScript and Django REST API integration.
 
 ### AI Engineering — RAG, Agents & Multilingual Document Q&A
 
@@ -212,7 +199,7 @@ I care about **maintainability, reusable architecture, accessible interfaces, re
 - **PyPI:** [pypi.org/user/huachenlihx](https://pypi.org/user/huachenlihx/)
 - **npm:** [npmjs.com/~huachenlihx](https://www.npmjs.com/~huachenlihx)
 - **Live business application:** [United Supermarket Adelaide](https://adelaide.unitedsupermarketlondon.ca/)
-- **Appointment Booking:** [Live website](https://appointment.founderdesign.com/) · [React Native mobile source](https://github.com/huachenlihx/appointment-mobile)
+- **Appointment Booking:** [Live website](https://appointment.founderdesign.com/)
 - **Demo:** [QR Code Creator](https://qrcode.founderdesigngroup.ca/)
 
 I’m interested in opportunities where I can contribute to **senior and staff-level full-stack engineering, frontend platforms, backend services, business-system integrations, search, or AI-enabled products**.
