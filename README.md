@@ -2,7 +2,7 @@
 
 ### Senior Full-Stack Software Engineer | Node.js & Python/Django | React & Next.js | React Native/Expo | AI Engineering
 
-I’m a software engineer based in Ontario, Canada, with **17+ years of professional software development experience** building and maintaining production applications. I work across frontend architecture, Node.js and Python backend APIs, database integration, automated testing, and delivery pipelines. More recently, I’ve been building practical **AI-powered applications** using LangGraph, OpenAI APIs, retrieval-augmented generation (RAG), and vector search.
+I’m a software engineer based in Ontario, Canada, with **17+ years of professional software development experience** building and maintaining production applications. I work across frontend architecture, Node.js and Python backend APIs, third-party integrations, relational and document databases, automated testing, and delivery pipelines. More recently, I’ve been building practical **AI-powered applications** using LangGraph, OpenAI APIs, retrieval-augmented generation (RAG), and vector search.
 
 **Open to opportunities:** Senior Software Engineer · Full-Stack Developer · AI Application Engineer
 
@@ -12,6 +12,7 @@ I’m a software engineer based in Ontario, Canada, with **17+ years of professi
 
 - **Production full-stack engineering:** React, Next.js, TypeScript, Node.js, Python, Django, Django REST Framework, REST APIs, and WebSockets. My earlier Node.js backend work at United Supermarket included user authentication and product-management services.
 - **Enterprise software delivery:** Developed and maintained production applications at **NCR / Candescent (2021–2026)**, including reusable React components shared across multiple applications and development teams, and real-time UI updates powered by WebSockets.
+- **API and business-system integration:** Built REST APIs, payment workflows with Stripe Checkout and webhooks, data exports, scheduled synchronization and business-process automation; worked across frontend, backend and database boundaries.
 - **AI application development:** Designed document ingestion and chunking, embedding and vector retrieval pipelines, LangGraph orchestration, grounded LLM responses, and AI-assisted training features.
 - **Quality and delivery:** Authored and maintained Jenkinsfiles and Jenkins CI jobs, investigated build failures, developed Playwright end-to-end tests, and worked with Git, Docker, code reviews, and WCAG guidance.
 - **AI-assisted engineering workflows:** Use Claude Code, Cursor, and OpenAI Codex (configured in VS Code); developed and customized Cursor skills, rules, hooks, and automation for code reviews, task planning, performance analysis, and Git/Jira workflows.
@@ -22,12 +23,13 @@ I’m a software engineer based in Ontario, Canada, with **17+ years of professi
 | Area | Technologies |
 | --- | --- |
 | **Frontend** | React, Next.js, React Native (Expo), TypeScript, JavaScript, Tailwind CSS, shadcn/ui |
-| **Backend** | Node.js (REST APIs, authentication, product management), Python, Django, Django REST Framework, REST APIs, WebSockets, Java, C# |
+| **Backend** | Node.js (REST APIs, authentication, product management), Next.js route handlers and middleware, Python, Django, Django REST Framework, REST APIs, WebSockets, Java, C# |
 | **AI / LLM** | LangGraph, LangChain, OpenAI APIs, RAG, embeddings, FAISS, PyTorch, multilingual MiniLM, Qwen |
-| **AI coding agents** | Claude Code, Cursor, OpenAI Codex (VS Code), customized Cursor skills, rules, hooks, and workflows |
-| **Databases** | PostgreSQL, MySQL, MariaDB, Microsoft SQL Server |
+| **AI coding agents** | Claude Code, Cursor, OpenAI Codex (VS Code), MCP tools, reusable skills, rules, hooks, and workflows |
+| **Databases** | PostgreSQL, MySQL, MariaDB, Microsoft SQL Server; MongoDB (development projects) |
+| **Integration & Search** | Stripe Checkout and webhooks, REST API integration, MySQL/MariaDB FULLTEXT search, FAISS vector retrieval, CSV/XLSX data exchange |
 | **Cloud & DevOps** | AWS (EC2, S3, RDS, Lambda, Elastic Beanstalk), Docker, Jenkins (Jenkinsfiles, CI jobs, build troubleshooting), Git, CI/CD, cPanel |
-| **Testing & Quality** | Playwright, Vitest, accessibility / WCAG, API testing |
+| **Testing & Quality** | Playwright, Vitest, Jest, Django tests, pytest, accessibility / WCAG, API testing |
 | **Collaboration** | Jira, Agile development, code reviews, cross-team reusable components |
 
 ## Selected work
@@ -49,6 +51,7 @@ Built multilingual business-facing web and administrative applications with work
 
 - Developed customer-facing interfaces and Django-backed content and administrative workflows.
 - Implemented operational reporting, PDF document generation, and CSV/XLSX exports.
+- Built product search using MySQL/MariaDB FULLTEXT search, modular search providers, scheduled data synchronization, and filtering across Django REST APIs and the React/Next.js interface.
 - Built scheduled training reminders and other business-process automation features.
 - Built a **LangGraph-based RAG chat assistant** that ingests business knowledge from PDF, Markdown, and text documents, uses OpenAI embeddings and FAISS semantic retrieval, and generates document-grounded answers.
 - Added **AI-assisted training-question generation** in English and Chinese using OpenAI APIs, including caching and regeneration when training content changes.
@@ -78,7 +81,7 @@ Developed a mobile application for United Supermarket Adelaide, connecting shopp
 A production-oriented QR code generator with customizable designs, logo overlays, downloadable PNG/SVG/PDF assets and ZIP bundles, responsive UI, API integration, and Stripe donation checkout.
 
 - Designed frontend and backend capabilities for QR asset creation and delivery.
-- Implemented form protection, API integrations, and payment webhook handling.
+- Implemented form protection, API integrations, Stripe Checkout, and payment webhook handling.
 - Worked on PostgreSQL integration and deployment workflows for the Django backend.
 
 **[Live demo](https://qrcode.founderdesigngroup.ca/)** · **[Frontend source](https://github.com/huachenlihx/qr-code-creator-frontend)**
@@ -112,15 +115,29 @@ Designed, developed, and deployed a full-stack appointment scheduling platform w
 
 *Both GitHub repositories (`appointment_web` and `appointment_api`) are private; source code is not publicly accessible.*
 
+### Appointment Booking — JWT, MongoDB & Hybrid Administration
+
+**Next.js · React · TypeScript · Python · Django REST Framework · JWT · MongoDB · Docker · Playwright**
+
+Developed separate development variants of the appointment platform to explore token-based authentication, document-oriented persistence, and reusable administration architecture without replacing the existing production application.
+
+- Implemented JWT access/refresh authentication for customer-facing APIs, with token rotation and logout/revocation support.
+- Adapted the Django application to MongoDB using the Django MongoDB backend, ObjectId-compatible migrations, and a local Docker replica set for transaction support.
+- Integrated Django Admin and a Next.js static dashboard under a shared origin, retaining Django session protection for administration and consistent navigation, branding, and theme controls.
+- Extracted reusable React administration layout components and shared CSS into `react-admin-branding-fdg`, with TypeScript declarations and framework-neutral navigation.
+- Expanded the Playwright suite to 25 test cases covering public APIs, authentication, customer UI, administration, and booking/calendar synchronization, including opt-in tests with dedicated credentials and database isolation guidance.
+
+*Development projects; the MongoDB variant is not presented as a production deployment. The expanded E2E suite has been authored, with full live execution and further regression validation remaining. Application source is not publicly shared.*
+
 ### Appointment Booking — React Native Mobile App (Android)
 
-**React Native · Expo SDK 57 · Expo Router · TypeScript · Django REST APIs · Session Authentication · CSRF Protection · EAS Build**
+**React Native · Expo · Expo Router · TypeScript · Django REST APIs · Session Authentication · CSRF Protection · EAS Build**
 
 Built a native Android customer application for the existing Appointment Booking platform, using the same Django backend as the Next.js website rather than a separate mobile backend.
 
 - Implemented customer registration and sign-in flows, account activation resend, password-reset requests, and password change, integrated with existing Django APIs.
 - Developed mobile screens for services, availability, booking, appointment history, rescheduling, and cancellation; booking-related workflows require further end-to-end validation.
-- Integrated Django session-cookie authentication and CSRF protection with a New Architecture-compatible native cookie manager; resolved an Android HTTPS CSRF 403 issue by supplying the expected API origin on state-changing requests.
+- Integrated Django session-cookie authentication and CSRF protection and resolved an Android HTTPS CSRF 403 issue by supplying the expected API origin on state-changing requests.
 - **Verified login and session persistence on a physical Samsung Android tablet**, including remaining signed in after fully closing and reopening the application.
 - Configured Expo Application Services (EAS) Android development builds and support for portrait/landscape orientation.
 
@@ -149,6 +166,7 @@ Alongside building AI-enabled applications, I use AI coding agents in day-to-day
 - Configured OpenAI Codex in Visual Studio Code and worked with Claude Code and Cursor for development, debugging, and code review.
 - Developed and customized Cursor skills and rules for React code review, performance optimization, and persistent planning across multi-step tasks.
 - Worked with Bash/PowerShell hooks and Python scripts supporting agent workflows, browser automation, and Git/Jira branch synchronization.
+- Configured reusable agent skills and Model Context Protocol (MCP) tools for browser inspection, persistent planning, database exploration, and development verification.
 - Use automated tests, code review, and CI validation to assess generated code rather than treating AI output as automatically correct.
 
 *Some tools and supporting workflow components are third-party; the description above refers to my own configuration, development, and customization work.*
@@ -160,7 +178,7 @@ I develop and publish reusable Python and Django packages on PyPI, with source c
 | Package | PyPI | GitHub | Keywords | Purpose |
 | --- | --- | --- | --- | --- |
 | **django-admin-management-fdg** | [PyPI](https://pypi.org/project/django-admin-management-fdg/) | [Repository](https://github.com/huachenlihx/django-admin-management-fdg) | Python, Django Admin, REST, RBAC, audit logging | Adds custom model- and object-level management buttons, pages, protected endpoints, grouped navigation and dashboard components. |
-| **django-admin-branding-fdg** | [PyPI](https://pypi.org/project/django-admin-branding-fdg/) | [Repository](https://github.com/huachenlihx/django-admin-branding-fdg) | Python, Django Admin, branding, static assets | Customizes the admin header, browser title, login logo and favicon through one configuration setting. |
+| **django-admin-branding-fdg** | [PyPI](https://pypi.org/project/django-admin-branding-fdg/) | [Repository](https://github.com/huachenlihx/django-admin-branding-fdg) | Python, Django Admin, branding, static assets | Customizes the admin header, browser title, login logo, favicon and optional footer through configuration. |
 | **django-notfound-page-fdg** | [PyPI](https://pypi.org/project/django-notfound-page-fdg/) | [Repository](https://github.com/huachenlihx/django-notfound-page-fdg) | Python, Django, HTTP 404, JSON APIs, templates | Provides configurable 404 pages with optional JSON responses for API requests. |
 | **django-accounts-framework-fdg** | [PyPI](https://pypi.org/project/django-accounts-framework-fdg/) | [Repository](https://github.com/huachenlihx/django-accounts-framework-fdg) | Python, Django, DRF, authentication, RBAC, UUID | Provides reusable account registration, activation, password resets, user administration and role management for new Django projects. |
 | **custom-timezone-fdg** | [PyPI](https://pypi.org/project/custom-timezone-fdg/) | [Repository](https://github.com/huachenlihx/custom_timezone_fdg) | Python, ZoneInfo, IANA time zones, DST, Django | Provides configurable business time zones, aware datetime conversion, parsing and formatting, with DST edge-case handling and optional Django integration. |
@@ -173,6 +191,7 @@ I publish reusable frontend components and data-processing utilities on npm for 
 
 | Package | npm | GitHub | Keywords | Purpose |
 | --- | --- | --- | --- | --- |
+| **react-admin-branding-fdg** | [npm](https://www.npmjs.com/package/react-admin-branding-fdg) | [Repository](https://github.com/huachenlihx/react-admin-branding-fdg) | React, Next.js, TypeScript, Django Admin, CSS themes | Provides a reusable admin layout with shared branding, navigation, user actions, footer and light/dark/auto themes across React and Django administration applications. |
 | **pdfjs-embed-viewer** | [npm](https://www.npmjs.com/package/pdfjs-embed-viewer) | [Repository](https://github.com/huachenlihx/pdfjs-embed-viewer) | React, Next.js, TypeScript, PDF.js | Embeds and renders PDF documents in React and Next.js applications. |
 | **form_recaptcha** | [npm](https://www.npmjs.com/package/form_recaptcha) | [Repository](https://github.com/huachenlihx/form_recaptcha) | React, Next.js, TypeScript, CAPTCHA, forms | Provides a reusable CAPTCHA component with controlled state for web forms. |
 | **pagination-dropdown-select** | [npm](https://www.npmjs.com/package/pagination-dropdown-select) | [Repository](https://github.com/huachenlihx/pagination-dropdown-select) | React, Next.js, TypeScript, pagination, accessibility | Provides page navigation and page-size selection with keyboard accessibility. |
@@ -184,7 +203,7 @@ I publish reusable frontend components and data-processing utilities on npm for 
 
 ## Engineering approach
 
-I care about **maintainability, reusable architecture, accessible interfaces, reliable APIs, and production-ready delivery**. I enjoy taking ownership of features end to end—from problem analysis and implementation through debugging, testing, and deployment. My AI interests build on that foundation: integrating LLMs into software systems with practical use cases and clear operational boundaries.
+I care about **maintainability, reusable architecture, accessible interfaces, reliable APIs, and production-ready delivery**. I enjoy taking ownership of features end to end—from problem analysis and implementation through debugging, testing, and deployment. I approach integrations with attention to authentication, data consistency, error handling, concurrency, and clear API contracts, and value communicating technical trade-offs during cross-team delivery. My AI interests build on that foundation: integrating LLMs into software systems with practical use cases and clear operational boundaries.
 
 ## Connect
 
@@ -196,4 +215,4 @@ I care about **maintainability, reusable architecture, accessible interfaces, re
 - **Appointment Booking:** [Live website](https://appointment.founderdesign.com/) · [React Native mobile source](https://github.com/huachenlihx/appointment-mobile)
 - **Demo:** [QR Code Creator](https://qrcode.founderdesigngroup.ca/)
 
-I’m interested in opportunities where I can contribute to **senior full-stack engineering, frontend platform development, backend services, or AI-enabled products**.
+I’m interested in opportunities where I can contribute to **senior and staff-level full-stack engineering, frontend platforms, backend services, business-system integrations, search, or AI-enabled products**.
