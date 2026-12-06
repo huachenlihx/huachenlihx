@@ -92,6 +92,10 @@ A production-oriented QR code generator with customizable designs, logo overlays
 
 Designed, developed, and deployed a full-stack appointment scheduling platform with separate customer-facing and backend applications, secure session authentication, role-based permissions, and automated appointment notifications. The production application runs across two HTTPS subdomains under `founderdesign.com`.
 
+### [appointment-booking-docker](https://github.com/huachenlihx/appointment-booking-docker)
+
+A public Docker Compose distribution is available for developers to explore and run the application locally. Clone the repository, pull the prebuilt frontend and backend images from my [Docker Hub](https://hub.docker.com/u/huachenlihx), and follow the README quick-start instructions to launch the complete application stack, including PostgreSQL and Mailpit. No application source code, separate runtime installations, or local image builds are required.
+
 **Frontend — `appointment_web` (private repository)**
 
 - Built a responsive five-step booking flow covering contact information, service selection, date, time, and confirmation, with sign-in required before proceeding and validated contact details.
