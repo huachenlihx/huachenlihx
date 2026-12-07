@@ -178,7 +178,15 @@ I develop and publish reusable Python and Django packages on PyPI, with source c
 
 ## Open-source React / TypeScript packages
 
-I publish reusable frontend components and data-processing utilities on npm for React and Next.js development. Selected packages:
+I publish reusable frontend components and data-processing utilities on npm for React and Next.js development.
+
+### [npm-package-integration-demo](https://github.com/huachenlihx/npm-package-integration-demo)
+
+An interactive Next.js 16, React 19, and TypeScript demo showcasing three of my published npm packages: **pdfjs-embed-viewer**, **form_recaptcha**, and **pagination-dropdown-select**. Developers can explore the integration examples and test the components locally using either the GitHub source code or the prebuilt Docker image.
+
+**[GitHub repository](https://github.com/huachenlihx/npm-package-integration-demo)** · **[Docker Hub image](https://hub.docker.com/r/huachenlihx/npm_package_integration_demo)**
+
+### Selected packages
 
 | Package | npm | GitHub | Keywords | Purpose |
 | --- | --- | --- | --- | --- |
